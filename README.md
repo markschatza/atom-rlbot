@@ -11,6 +11,12 @@ Here's my first attempt.
 - **Training:** Getting **180k steps/s** on a very custom fork of [buta-ppo](https://github.com/ButaMasta/buta-ppo). Started with behavioral cloning (BC) of Galactus, then ran the same PPO recipe my main run uses.
 - **Runtime:** Pure NumPy inference (`src/bot.py`) + the 551 KB `src/atom.bin` checkpoint — no PyTorch, no GPU required.
 
+## New model on the Pareto front
+
+![Atom on the 1v1 Pareto frontier](atom_1v1_frontier.png)
+
+*Shipped checkpoint: `cand_u371910.bin` — 36.6B steps, 0.389M weights (551 KB INT8), ~1357 1v1 MMR.*
+
 ## Running Locally (RLBot v5)
 
 ```bash
