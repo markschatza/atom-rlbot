@@ -1,0 +1,17 @@
+#:schema https://rlbot.org/schemas/agent.json
+
+[settings]
+name = "Atom"
+agent_id = "markschatza/atom/v1"
+loadout_file = "loadout.toml"
+logo_file = "logo.png"
+run_command = "python bot.py"
+run_command_linux = "python3 bot.py"
+
+[details]
+description = "1v1 Rocket League bot powered by a 388,506-parameter INT8 looped MLP + SwiGLU model (551 KB, pure NumPy inference) trained on a GTX 1660 Ti."
+fun_fact = "The entire INT8 network is only 551 KB — small enough to fit multiple copies inside L2 cache, trained at 180k steps/s on a 1660 Ti with no tensor cores."
+source_link = "https://github.com/markschatza/atom-rlbot"
+developer = "Mark Schatza"
+language = "Python"
+tags = ["1v1"]

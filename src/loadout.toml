@@ -1,0 +1,49 @@
+# Atom loadout: sciency Octane (Neural Network + Reactor + Plasma + Tachyon III + Atomizer)
+
+[blue_loadout]
+  team_color_id = 66          # Deep Cherenkov navy
+  custom_color_id = 9         # Bright quantum cyan-blue
+  car_id = 23                 # Octane
+  decal_id = 6083             # Neural Network
+  wheels_id = 3079            # Reactor
+  boost_id = 52               # Plasma
+  antenna_id = 0
+  hat_id = 0
+  paint_finish_id = 0
+  custom_finish_id = 0
+  engine_audio_id = 0
+  trails_id = 3577            # Tachyon III
+  goal_explosion_id = 2817    # Atomizer
+  [blue_loadout.paint]
+    car_paint_id = 12             # Titanium White
+    decal_paint_id = 4            # Sky Blue
+    wheels_paint_id = 4           # Sky Blue
+    boost_paint_id = 4            # Sky Blue
+    antenna_paint_id = 0
+    hat_paint_id = 0
+    trails_paint_id = 4           # Sky Blue
+    goal_explosion_paint_id = 4   # Sky Blue
+
+[orange_loadout]
+  team_color_id = 63          # Deep fusion amber
+  custom_color_id = 0         # Bright plasma white
+  car_id = 23                 # Octane
+  decal_id = 6083             # Neural Network
+  wheels_id = 3079            # Reactor
+  boost_id = 52               # Plasma
+  antenna_id = 0
+  hat_id = 0
+  paint_finish_id = 0
+  custom_finish_id = 0
+  engine_audio_id = 0
+  trails_id = 3577            # Tachyon III
+  goal_explosion_id = 2817    # Atomizer
+  [orange_loadout.paint]
+    car_paint_id = 12             # Titanium White
+    decal_paint_id = 10           # Orange
+    wheels_paint_id = 10          # Orange
+    boost_paint_id = 10           # Orange
+    antenna_paint_id = 0
+    hat_paint_id = 0
+    trails_paint_id = 10          # Orange
+    goal_explosion_paint_id = 10  # Orange

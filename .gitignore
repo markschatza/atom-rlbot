@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+bob_build/
+bob_build_*/
+buildinfo.toml
