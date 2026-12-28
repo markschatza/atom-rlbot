@@ -17,6 +17,27 @@ Here's my first attempt.
 
 *Shipped checkpoint: `cand_u371910.bin` — 36.6B steps, 0.389M weights (551 KB INT8), ~1357 1v1 MMR.*
 
+### 1v1 Head-to-Head vs. Public RLBot Pack Bots
+
+4 × 5-minute 1v1 matches per opponent in RocketSim (`cand_u371910.bin`, greedy):
+
+| Opponent | W–L | Goals (GF–GA) | Goal Share |
+| --- | :---: | :---: | :---: |
+| Ducky | 4–0 | 48–12 | 80.0% |
+| Nexto | 4–0 | 48–20 | 70.6% |
+| Ripple v1.0 | 3–1 | 36–19 | 65.5% |
+| LeBot+ (SeerV4) | 4–0 | 20–11 | 64.5% |
+| SeerV6 32400 | 3–1 | 23–13 | 63.9% |
+| Rain | 3–1 | 27–19 | 58.7% |
+| Ripple v1.1 | 2–2 | 23–20 | 53.5% |
+| QuestionMark (?) | 1–3 | 20–23 | 46.5% |
+| Fury | 0–4 | 21–35 | 37.5% |
+| ChronosV2.1 | 0–4 | 15–56 | 21.1% |
+| Megabyte | 0–4 | 10–45 | 18.2% |
+| Dice | 0–4 | 9–41 | 18.0% |
+| Kira | 0–4 | 9–42 | 17.6% |
+| GalactusV2 | 0–4 | 9–64 | 12.3% |
+
 ## Running Locally (RLBot v5)
 
 ```bash
