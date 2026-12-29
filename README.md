@@ -8,7 +8,7 @@ Here's my first attempt.
 
 - **Model:** 388,506-parameter looped MLP + SwiGLU (`d=192`, `ffn=576`, `K=4`) stored as INT8.
 - **Footprint:** Only **551 KB**, small enough to fit multiple opponents inside the L2 cache of my CPU or 1660 Ti during rollouts.
-- **Training:** Started on a GTX 1660 Ti at **180k steps/s** on a custom fork of [buta-ppo](https://github.com/ButaMasta/buta-ppo) (BC of Galactus → PPO to `36.6B` steps / ~1357 MMR), then scaled to `77.2B` steps with pure goal-only RL in GPU CARL (**1.77M steps/s** on a rented RTX 4070 Super, ~\$0.85 total) using self-play + PFSP + GPU `ChronosV2.1`, `Dice`, and `Kira`.
+- **Training:** Started on a GTX 1660 Ti at **180k steps/s** on a custom fork of [buta-ppo](https://github.com/ButaMasta/buta-ppo) (BC of Galactus → PPO to `36.6B` steps / ~1357 MMR), then scaled to `77.2B` steps with pure goal-only RL in GPU CARL (**1.77M steps/s** on a rented RTX 4070 Super, ~$0.85 total) using self-play + PFSP + GPU `ChronosV2.1`, `Dice`, and `Kira`.
 - **Runtime:** Pure NumPy inference (`src/bot.py`) + the 551 KB `src/atom.bin` checkpoint — no PyTorch, no GPU required.
 
 ## New model on the Pareto front
